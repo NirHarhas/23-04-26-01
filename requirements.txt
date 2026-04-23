@@ -10,3 +10,4 @@ qrcode
 requests==2.3.0
 pyyaml==3.10
 python-dotenv==0.21.0
+python-dotenv==0.21.1
